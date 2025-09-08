@@ -77,7 +77,7 @@ const Weather = () => {
     {weatherData &&(
       <>
              <img src={weatherData.icon} alt=""  className='weather-icon'/>
-       <p className='temperature'>{weatherData.temperature}°c</p>
+       <p className='temperature'>{weatherData.temperature}°C</p>
        <p className='location'>{weatherData.location}</p>
 
        <div className="weather-data">
@@ -93,7 +93,7 @@ const Weather = () => {
         <div className="col">
           <img src={windIcon} alt="" />
           <div>
-            <p>{weatherData.windSpeed} m/s</p>
+            <p>{weatherData.windSpeed} km/h</p>
            <span>Wind Speed</span>
           </div>
         </div>
